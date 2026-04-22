@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kumar Portfolio</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#020617;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* BACKGROUND GLOW */
+body::before{
+    content:'';
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,#00f0ff33,transparent);
+    top:-200px;
+    left:-200px;
+    filter:blur(120px);
+}
+body::after{
+    content:'';
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,#ff00ff33,transparent);
+    bottom:-200px;
+    right:-200px;
+    filter:blur(120px);
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    backdrop-filter:blur(15px);
+    z-index:1000;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+.hero h1{
+    font-size:60px;
+    background:linear-gradient(90deg,#00f0ff,#ff00ff);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+/* FLOAT */
+.float{
+    animation:float 4s ease-in-out infinite;
+}
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+}
+
+/* GLASS */
+.glass{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(20px);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 0 30px rgba(0,255,255,0.2);
+}
+
+/* PROFILE */
+.profile{
+    padding:100px 20px;
+    display:flex;
+    justify-content:center;
+}
+.profile img{
+    width:120px;
+    border-radius:50%;
+    margin-bottom:20px;
+}
+
+/* EXP */
+.exp{
+    padding:80px 20px;
+    text-align:center;
+}
+
+/* SECTION */
+.section{
+    padding:100px 40px;
+}
+.section h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* CARD */
+.card{
+    overflow:hidden;
+    border-radius:15px;
+    cursor:pointer;
+}
+.card img, .card video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.4s;
+}
+.card:hover img,
+.card:hover video{
+    transform:scale(1.1);
+}
+.card:hover{
+    box-shadow:0 0 20px #00f0ff;
+    transform:translateY(-10px);
+}
+
+/* CONTACT */
+.contact a{
+    text-decoration:none;
+    display:block;
+    margin:12px 0;
+    font-size:16px;
+}
+.contact a i{
+    margin-right:10px;
+    font-size:18px;
+}
+.contact a:hover{
+    opacity:0.7;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:40px;
+    opacity:0.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>⚡ KUMAR</h2>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h1 class="float">Future Visual Designer</h1>
+    <p>Motion • 3D • Editing</p>
+</section>
+
+<!-- PROFILE -->
+<section class="profile">
+    <div class="glass float">
+        <img src="your-photo.jpg">
+        <h2>Your Name</h2>
+        <p>Creative designer building futuristic visuals & motion experiences.</p>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp">
+    <h2>Experience</h2>
+    <div class="glass">
+        <p>✔ 2+ Years Motion Design</p>
+        <p>✔ 20+ Clients</p>
+        <p>✔ Ads & Social Media Specialist</p>
+    </div>
+</section>
+
+<!-- POSTER -->
+<section class="section">
+    <h2>Poster Design</h2>
+    <div class="grid">
+        <div class="card glass"><img src="poster1.jpg"></div>
+        <div class="card glass"><img src="poster2.jpg"></div>
+        <div class="card glass"><img src="poster3.jpg"></div>
+    </div>
+</section>
+
+<!-- BLENDER -->
+<section class="section">
+    <h2>Blender 3D</h2>
+    <div class="grid">
+        <div class="card glass">
+            <video src="blender1.mp4" autoplay muted loop></video>
+        </div>
+    </div>
+</section>
+
+<!-- SHOOT -->
+<section class="section">
+    <h2>Shoot + Editing</h2>
+    <div class="grid">
+        <div class="card glass">
+            <video src="shoot1.mp4" autoplay muted loop></video>
+        </div>
+    </div>
+</section>
+
+<!-- EDIT -->
+<section class="section">
+    <h2>Video Editing</h2>
+    <div class="grid">
+        <div class="card glass">
+            <video src="edit1.mp4" autoplay muted loop></video>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+    <h2>Contact Me</h2>
+
+    <div class="glass contact" style="max-width:600px;margin:auto;text-align:center;">
+
+        <h3>Your Name</h3>
+        <p style="opacity:0.7;">Let’s work together 🚀</p>
+
+        <a href="tel:+919876543210" style="color:#00f0ff;">
+            <i class="fa-solid fa-phone"></i> +91 98765 43210
+        </a>
+
+        <a href="mailto:youremail@gmail.com" style="color:#ff00ff;">
+            <i class="fa-solid fa-envelope"></i> youremail@gmail.com
+        </a>
+
+        <a href="https://wa.me/919876543210" target="_blank" style="color:#25D366;">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+
+        <a href="https://www.linkedin.com/in/yourprofile" target="_blank" style="color:#00f0ff;">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn Profile
+        </a>
+
+        <p style="margin-top:15px; opacity:0.6;">
+            📍 Your Address, India
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Kumar Portfolio
+</footer>
+
+</body>
+</html>
